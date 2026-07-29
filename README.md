@@ -100,10 +100,12 @@ java -cp "bin:lib/*" PhotoAlbumApp   # On Windows replace : with ;
 - Navigation: use Next and Previous to move through the photo list. The controller maintains a simple index for this.
 - Sorting: click a sort button to reorder photos and refresh the view.
 
-## Design notes and suggestions
+## Future Improvements
+<!--
 - Current coupling: Model holds a direct reference to View and calls view.notifyRepaint(); likewise the View accesses the Model. This is simple but tightly coupled. Consider using listener interfaces or Observer pattern to decouple model→view updates.
 - notifyRepaint() calls model.nextOrPreviousPhoto(0) which produces a control flow where the view calls back into the model; consider separating concerns so view repainting is purely view-side logic and the model exposes a "current photo" accessor instead.
-- Input validation: add robust validation for date parsing and file existence; consider displaying error dialogs rather than plain JLabels appended to forms.
+-->
+- Input validation: Adding robust validation for date parsing and file existence
 - Persistence: currently photos only exist in memory. Add serialization (JSON, XML) or a small local DB to persist between runs.
 
 ## Tests
