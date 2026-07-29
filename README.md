@@ -107,9 +107,7 @@ java -cp "bin:lib/*" PhotoAlbumApp   # On Windows replace : with ;
 -->
 - Input validation: Adding robust validation for date parsing and file existence
 - Persistence: currently photos only exist in memory. Add serialization (JSON, XML) or a small local DB to persist between runs.
-
-## Tests
-No automated tests are included. For maintainability, consider adding JUnit tests for sorting logic and for manipulating the Photo model.
+- Automated JUnit tests for maintainability
 
 <!--
 ## Contributing
