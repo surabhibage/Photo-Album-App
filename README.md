@@ -109,6 +109,7 @@ java -cp "bin:lib/*" PhotoAlbumApp   # On Windows replace : with ;
 ## Tests
 No automated tests are included. For maintainability, consider adding JUnit tests for sorting logic and for manipulating the Photo model.
 
+<!--
 ## Contributing
 Contributions are welcome. Typical workflow:
 1. Fork the repo
@@ -116,12 +117,4 @@ Contributions are welcome. Typical workflow:
 3. Add tests where appropriate
 4. Open a pull request with a clear description of changes
 
-## License
-No license specified. If you plan to make this public for reuse, add a LICENSE file (for example, MIT or Apache-2.0).
-
----
-
-If you want, I can commit this README to the repository for you. I can also:
-- add a CONTRIBUTING.md with guidance for contributors,
-- add a simple persistence layer to save the photo list between runs,
-- or refactor notifyRepaint() and the model/view interaction to reduce coupling and improve testability.
+-->
