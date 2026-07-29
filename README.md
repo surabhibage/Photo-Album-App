@@ -1,6 +1,6 @@
 # Photo Album App
 
-A simple Java Swing desktop app for managing a photo album. It demonstrates an MVC-style structure and includes features to add, delete, view, and sort photos. The app is intended as a small educational project showcasing UI with Swing, basic model/view/controller separation, and the Strategy pattern for sorting.
+A simple Java Swing desktop app for managing a photo album. It demonstrates an MVC-style structure and includes features to add, delete, view, and sort photos. This app showcases UI with Swing, uses basic model/view/controller separation, and the Strategy pattern for sorting.
 
 ## Features
 - Add photos by providing name, file path, and date added
