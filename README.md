@@ -12,7 +12,7 @@ A simple Java Swing desktop app for managing a photo album. It demonstrates an M
 ## Stack
 - Language(s): Java (SE)
 - Framework / runtime: Java SE (Swing)
-- Notable patterns: MVC (Model-View-Controller), Strategy pattern for sorting, simple Iterator usage
+- Notable patterns: MVC (Model-View-Controller), Strategy pattern for sorting, Iterator pattern
 
 ## Repository layout
 ```
